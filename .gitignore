@@ -1,0 +1,9 @@
+# Unredacted originals stay local; publish only evidence/screenshots/ (redacted, renamed)
+evidence/Screenshot *.png
+
+# Python virtual environment for sigma-cli
+.venv/
+
+# Word drafts stay local; publish the .md and PDF versions
+*.docx
+~$*

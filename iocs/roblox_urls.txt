@@ -1,0 +1,11 @@
+# Roblox lookalike URLs from the OpenPhish community feed (collected 2026-12-14)
+hxxps://www[.]roblox[.]ss/games/83439180958914/Untitled-Experience?privateServerLinkCode=08932452471653368352073072385936
+hxxps://www[.]roblox[.]com[.]ss/games/18164723561/UNTITLED-HANGOUT?privateServerLinkCode=18161816569587933334603523330607
+hxxps://www[.]roblox[.]com[.]ss/games/920587237/DAY-13-Adopt-Me?privateServerLinkCode=57459913140390021455684713372633   # scanned
+hxxps://www[.]roblox[.]com[.]ss/users/860505700/profile
+hxxps://roblox[.]com[.]ss/communities/6194754031/Noreason
+hxxp://roblox[.]com[.]ss/communities/7256609825/FluXxyBlox
+hxxps://roblox[.]com[.]ss/communities/4024941391/caramelpanda420
+hxxps://robiox[.]com[.]gr/games/16146832113/Anime-Vanguards-Extermination-Event-Pt-1?privateServerLinkCode=66706794730014185209872989794499
+hxxps://robiox[.]com[.]gr/games/16146832113/Anime-Vanguards-Extermination-Event-Pt-2?privateServerLinkCode=66706794730014185209872989794499
+hxxps://robiox[.]com[.]gr/games/16146832113/Anime-Vanguards-Godly-Ascension?privateServerLinkCode=66706794730014185209872989794499
