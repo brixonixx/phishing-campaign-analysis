@@ -25,7 +25,7 @@ The project rule was "never enter anything on the pages". To confirm the login s
 | POST bodies | Not captured (HAR shows `-`). They are telemetry/experimentation routes, not login routes. |
 | Credential capture on landing page | **Not observed.** No request to a login path, no form POST, and the words "password", "login" and "signin" do not appear in the scan JSON. No DOM in the export. |
 | Links | 4 anchors, all real Roblox: `create[.]roblox[.]com/`, `create[.]roblox[.]com/store/models?keyword=`, `www[.]roblox[.]com/communities/295182` (Uplift Games), `devforum[.]roblox[.]com/t/credits/71812`. |
-| Rewritten host | Failed request to `hxxps://assetgame[.]roblox[.]com[.]ss/game/report-event?…` (connection reset). Real Roblox uses assetgame.roblox.com, so "roblox.com" has been rewritten to "roblox.com.ss". The robiox scan had the same pattern (assetgame[.]com[.]gr). |
+| Rewritten host | Failed request to `hxxps://assetgame[.]roblox[.]com[.]ss/game/report-event?…` (connection reset). Real Roblox uses assetgame.roblox.com, so "roblox.com" has been rewritten to "roblox[.]com[.]ss". The robiox scan had the same pattern (assetgame[.]com[.]gr). |
 | Cookies | `A2L0g1nC3ssto` = 1797261094 (= 2026-12-14 15:11:34 UTC, the document's `Date` header), path /, HttpOnly, Secure, SameSite=Strict, expires 100 h later. `RBXcb` = Roblox's normal tracking flags, path /games/920587237, ~6 months. |
 | Console / JS globals | 49 messages: CORS errors for Roblox fonts, lms/voice.roblox.com, Sentry and the 302s to www.roblox.com; "Tried to load AngularJS more than once". Globals are Roblox's normal front-end objects (`Roblox`, `RobloxTracer`, jQuery, Sentry). |
 
@@ -58,7 +58,7 @@ What this adds:
 | Requests / to attacker IP | 231 / 45 | 231 / 45 |
 | GET / POST to attacker host | 27 / 18 | 27 / 18 |
 | Roblox API routes on own host, 302s to www.roblox.com | yes, 5 | yes, 5 |
-| `assetgame` host rewritten | assetgame.roblox.com.ss | assetgame.com.gr |
+| `assetgame` host rewritten | assetgame[.]roblox[.]com[.]ss | assetgame[.]com[.]gr |
 | A2L0g1nC3ssto cookie | first-visit timestamp, 100 h | same |
 | Links | 4, all real Roblox | 3, all real Roblox |
 | Credential form | yes, behind Log In (VM) | not tested |

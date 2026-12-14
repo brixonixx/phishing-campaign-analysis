@@ -1,0 +1,42 @@
+title: DNS Query to Roblox Lookalike Phishing Domains
+id: f667e9e5-a273-4530-a96c-2c61a57293d6
+status: experimental
+description: Detects DNS lookups of lookalike Roblox domains hosting a cloned Roblox game page with a fake sign-in form (Domains From OpenPhish, Dec 14 2026).
+references:
+    - https://openphish.com/feed.txt
+    - https://github.com/brixonixx/phishing-campaign-analysis
+author: brixonixx
+date: 2026-12-14
+tags:
+    - attack.initial-access
+    - attack.t1566.002
+logsource:
+    category: dns_query
+    product: windows
+detection:
+    selection_exact:
+        QueryName:
+            - 'roblox.com.ss'
+            - 'roblox.ss'
+            - 'robiox.com.gr'
+            - 'roblox.com.gr'
+            - 'www.roblox.ly'
+            - 'www.roblox.et'
+            - 'r.oblox.com.et'
+
+
+    selection_sub:
+        QueryName|endswith:
+            - '.roblox.com.ss'
+            - '.roblox.ss'
+            - '.robiox.com.gr'
+            - '.roblox.com.gr'
+            - '.oblox.com.et'
+    condition: 1 of selection_*
+
+
+
+falsepositives:
+    - Security researchers, sandboxes or threat-intel tools resolving these domains.
+level: high
+
